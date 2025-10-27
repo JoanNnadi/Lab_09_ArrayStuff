@@ -164,7 +164,7 @@ public class Main {
 
         //  Display results
         System.out.println("\n------------------------------------");
-        System.out.printf("The random array sum of dataPoints: %d%n", +sum);
+        System.out.printf("The sum of random array dataPoints: %d%n", +sum);
         System.out.printf("The random array average of dataPoints is: %.2f%n", average);
         System.out.println("---======================================------===============");
 
